@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="style.css"?>
+
+<makeupProducts>
+    <product>
+        <name>Matte Liquid Lipstick</name>
+        <price>1200 PKR</price>
+        <description>Long-lasting, highly pigmented matte finish lipstick available in various shades.</description>
+    </product>
+
+    <product>
+        <name>Hydrating Foundation</name>
+        <price>2500 PKR</price>
+        <description>Lightweight, full-coverage foundation that keeps your skin hydrated all day.</description>
+    </product>
+
+    <product>
+        <name>Waterproof Mascara</name>
+        <price>1800 PKR</price>
+        <description>Smudge-proof and volumizing mascara for dramatic, long-lasting lashes.</description>
+    </product>
+
+    <product>
+        <name>Blush Palette</name>
+        <price>2200 PKR</price>
+        <description>A set of 4 blendable blush shades for a natural, rosy glow.</description>
+    </product>
+
+    <product>
+        <name>Highlighter Stick</name>
+        <price>1500 PKR</price>
+        <description>Creamy, buildable highlighter for a radiant and dewy finish.</description>
+    </product>
+
+    <product>
+        <name>Eyebrow Pomade</name>
+        <price>1300 PKR</price>
+        <description>Long-wear eyebrow pomade for perfectly sculpted brows.</description>
+    </product>
+
+    <product>
+        <name>Setting Spray</name>
+        <price>2000 PKR</price>
+        <description>Lightweight mist to set makeup for a fresh look all day long.</description>
+    </product>
+
+    <product>
+        <name>Eyeshadow Palette</name>
+        <price>3000 PKR</price>
+        <description>Highly pigmented eyeshadow palette with 12 stunning shades.</description>
+    </product>
+
+    <product>
+        <name>BB Cream</name>
+        <price>1700 PKR</price>
+        <description>All-in-one BB cream for hydration, coverage, and sun protection.</description>
+    </product>
+
+    <product>
+        <name>Makeup Remover Wipes</name>
+        <price>800 PKR</price>
+        <description>Gentle cleansing wipes to remove makeup while keeping skin nourished.</description>
+    </product>
+</makeupProducts>

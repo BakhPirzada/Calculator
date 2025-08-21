@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+
+<style>
+div{
+    height: 200px;
+    width: 400px;
+    text-align: center;
+    border: solid purple 3px;
+    background-color: rgba(128, 0, 128, 0.443);
+    padding-top: 5%;
+}
+h1{
+    text-align: center;
+    font-family: Edwardian Script ITC;
+    font-size: 65px;
+}
+.input{
+    height: 30px;
+    width: 40%;
+    border-radius: 10px;
+    border: none;
+    padding-left: 3%;
+}
+#btn{
+    height: 30px;
+    width: 10%;
+    border: none;
+    border-radius: 10px;
+    background-color: purple;
+    color: white;
+    font-weight: bold;
+}
+#se{
+    height: 30px;
+    width: 40%;
+    border-radius: 10px;
+    border: none;
+    padding-left: 3%;
+}
+</style>
+
+<body>
+    <h1><u>Calculator</u></h1>
+<center><div>
+        <input type="number" placeholder="Enter a Number" id="n1" class="input">
+        <input type="number" placeholder="Enter a Number" id="n2" class="input">
+        <br><br>
+        <select id="se">
+            <option value="">Select an Operator</option>
+            <option value="+">+</option>
+            <option value="-">-</option>
+            <option value="*">*</option>
+            <option value="/">/</option>
+        </select>
+        <input type="button" value="=" onclick="calculate()" id="btn">
+        <br><br>
+        <h2 id="h2"><u>Result</u></h2>
+    </div>
+</center>
+
+    <script src="calculate.js"></script>
+</body>
+</html>
